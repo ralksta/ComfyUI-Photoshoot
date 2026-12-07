@@ -1,0 +1,54 @@
+{
+  "_comment": [
+    "Wording lab: missing hairstyles from the Female Anime Hairstyles sheet",
+    "(Twin Tails, Hime Cut, Twin Braids, Drill Curls, Half-Up with bow)."
+  ],
+  "format": "photoshoot-wortlabor/1",
+  "name": "Neue Frisuren",
+  "seeds": [776610, 1401181143, 42],
+  "bildformat": "2:3",
+  "basis": {"von": "beispiel-workflow", "bildausschnitt": "Porträt", "kamera_mit_ausschnitt": true},
+  "gruppen": [
+    {
+      "id": "A",
+      "titel": "Neue Frisuren",
+      "slot": "person",
+      "bildausschnitt": "Porträt",
+      "feste": {"pose": {"preset": ["haltung/Stehend", "koerper/Frontal zur Kamera"]}},
+      "zusatz": {"feld": "hair", "felder": {"headwear": null, "free": null}},
+      "kandidaten": [
+        {
+          "id": "twin-tails",
+          "label": "Twin Tails",
+          "wortlaut": "long voluminous {c} hair tied into two high twin tails on either side of the head"
+        },
+        {
+          "id": "hime-cut",
+          "label": "Hime Cut",
+          "wortlaut": "long straight {c} hair in a Japanese hime cut with heavy blunt bangs and sharp cheek-length sidelocks framing the face"
+        },
+        {
+          "id": "twin-braids",
+          "label": "Twin Braids",
+          "wortlaut": "long {c} hair woven into two symmetrical twin braids hanging forward over both shoulders"
+        },
+        {
+          "id": "drill-curls",
+          "label": "Drill Curls",
+          "wortlaut": "long {c} hair styled in two thick spiral twin drill curls hanging symmetrically on both sides"
+        },
+        {
+          "id": "half-up-bow",
+          "label": "Half-Up mit Schleife",
+          "wortlaut": "long wavy {c} hair in a half-up hairstyle tied at the back with a large satin ribbon bow"
+        },
+        {
+          "id": "kontrolle-wellen",
+          "label": "Lange Wellen",
+          "kontrolle": true,
+          "wortlaut": "long wavy {c} hair"
+        }
+      ]
+    }
+  ]
+}

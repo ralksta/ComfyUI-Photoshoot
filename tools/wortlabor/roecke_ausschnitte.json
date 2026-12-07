@@ -1,0 +1,115 @@
+{
+  "_comment": [
+    "Wording lab: missing skirt cuts (Group A) and neckline tops (Group B)",
+    "from the Anime Skirts and Neckline Styles charts."
+  ],
+  "format": "photoshoot-wortlabor/1",
+  "name": "Röcke & Ausschnitte",
+  "seeds": [776610, 1401181143, 42],
+  "bildformat": "2:3",
+  "basis": {"von": "beispiel-workflow", "bildausschnitt": "Ganzkörper", "kamera_mit_ausschnitt": true},
+  "gruppen": [
+    {
+      "id": "A",
+      "titel": "Neue Röcke",
+      "slot": "person",
+      "bildausschnitt": "Ganzkörper",
+      "feste": {"pose": {"preset": ["haltung/Stehend", "koerper/Frontal zur Kamera"]}},
+      "zusatz": {
+        "feld": "bottom",
+        "felder": {
+          "top": "plain fitted sleeveless top",
+          "topColor": "white",
+          "bottomColor": "navy blue",
+          "bottomMaterial": null,
+          "hosiery": "bare legs",
+          "hosieryColor": null,
+          "free": null
+        }
+      },
+      "kandidaten": [
+        {
+          "id": "box-pleats",
+          "label": "Kellerfaltenrock",
+          "wortlaut": "box-pleated mini skirt with crisp wide flat inverted pleats"
+        },
+        {
+          "id": "a-line-mini",
+          "label": "A-Linien-Minirock",
+          "wortlaut": "smooth structured A-line mini skirt flaring gently from the waist without pleats"
+        },
+        {
+          "id": "plaid-pleats",
+          "label": "Karierter Faltenrock",
+          "person_felder": {"bottomColor": null},
+          "wortlaut": "tartan plaid pleated mini skirt in classic navy, red and white check pattern"
+        },
+        {
+          "id": "high-waist-mini",
+          "label": "High-Waist-Minirock",
+          "wortlaut": "high-waisted mini skirt with a wide structured waistband and two decorative side buttons"
+        },
+        {
+          "id": "circle-skirt",
+          "label": "Tellerrock",
+          "wortlaut": "full circular mini skirt with soft rippling waves around the flared hem"
+        },
+        {
+          "id": "kontrolle-mini",
+          "label": "Minirock",
+          "kontrolle": true,
+          "wortlaut": "mini skirt"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "titel": "Neue Ausschnitte",
+      "slot": "person",
+      "bildausschnitt": "Halbtotale",
+      "feste": {"pose": {"preset": ["haltung/Stehend", "koerper/Frontal zur Kamera"]}},
+      "zusatz": {
+        "feld": "top",
+        "felder": {
+          "topColor": "navy blue",
+          "bottom": "high-waisted knee-length pencil skirt",
+          "bottomColor": "black",
+          "free": null
+        }
+      },
+      "kandidaten": [
+        {
+          "id": "queen-anne",
+          "label": "Queen-Anne-Top",
+          "wortlaut": "fitted sleeveless top with a Queen Anne neckline, a high standing collar curving around the back of the neck into a sweetheart opening at the chest"
+        },
+        {
+          "id": "boat-neck",
+          "label": "U-Boot-Top",
+          "wortlaut": "fitted sleeveless top with a wide horizontal boat neckline stretching straight from shoulder to shoulder"
+        },
+        {
+          "id": "spaghetti-strap",
+          "label": "Spaghettiträger-Top",
+          "wortlaut": "simple fitted camisole top with thin delicate spaghetti straps and a soft scoop neckline"
+        },
+        {
+          "id": "jewel-neck",
+          "label": "Rundhals-Top",
+          "wortlaut": "fitted sleeveless top with a smooth high round jewel neckline sitting close to the base of the throat"
+        },
+        {
+          "id": "scoop-neck",
+          "label": "Scoop-Neck-Top",
+          "wortlaut": "fitted sleeveless top with a deep wide U-shaped scoop neckline"
+        },
+        {
+          "id": "kontrolle-herz",
+          "label": "Top mit Herzausschnitt",
+          "kontrolle": true,
+          "wortlaut": "fitted short-sleeved top with a sweetheart neckline"
+        }
+      ]
+    }
+  ]
+}

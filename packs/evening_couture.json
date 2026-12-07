@@ -1,0 +1,113 @@
+{
+  "format": "photoshoot-presets/1",
+  "name": "Red Carpet & Couture",
+  "entries": [
+    {
+      "field": "bodysuit",
+      "label": "Couture-Abendkleid mit Schleppe",
+      "en": "Couture draped evening gown",
+      "group": "Couture & Gala",
+      "prompt": "floor-length couture draped silk evening gown with sculpted sweetheart bodice, high leg slit and sweeping train"
+    },
+    {
+      "field": "bodysuit",
+      "label": "Pailletten-Galakleid",
+      "en": "Full-length sequin gala gown",
+      "group": "Couture & Gala",
+      "prompt": "floor-length shimmering gold and champagne hand-beaded sequin gala evening gown with plunging neckline"
+    },
+    {
+      "field": "bodysuit",
+      "label": "Samt-Meerjungfrauenkleid",
+      "en": "Velvet mermaid evening gown",
+      "group": "Couture & Gala",
+      "prompt": "floor-length deep emerald velvet off-shoulder mermaid evening gown flaring dramatically below the knees"
+    },
+    {
+      "field": "top",
+      "label": "Seiden-Smoking-Blazer",
+      "en": "Tailored satin tuxedo blazer",
+      "group": "Couture & Gala",
+      "prompt": "tailored black wool evening tuxedo blazer with lustrous black silk satin shawl lapels"
+    },
+    {
+      "field": "top",
+      "label": "Kunstpelz-Stola",
+      "en": "Plush faux-fur evening stole",
+      "group": "Couture & Gala",
+      "prompt": "luxurious plush ivory faux-fur red carpet evening capelet stole draped across the shoulders"
+    },
+    {
+      "field": "bottom",
+      "label": "Seiden-Smokinghose",
+      "en": "High-waist satin tuxedo trousers",
+      "group": "Couture & Gala",
+      "prompt": "high-waisted tailored black evening tuxedo trousers with lustrous silk satin side stripes"
+    },
+    {
+      "field": "jewellery",
+      "label": "Diamant-Collier",
+      "en": "Sparkling crystal diamond necklace",
+      "group": "Couture & Gala",
+      "prompt": "a sparkling red-carpet crystal diamond collar necklace catching studio catchlights"
+    },
+    {
+      "field": "jewellery",
+      "label": "Abend-Clutch (Satin)",
+      "en": "Metallic satin evening clutch",
+      "group": "Couture & Gala",
+      "prompt": "holding a sleek metallic gold satin box evening clutch bag"
+    }
+  ],
+  "outfits": [
+    {
+      "name": "Red Carpet Gown",
+      "name_de": "Red Carpet Abendkleid",
+      "fields": {
+        "bodysuit": "Couture draped evening gown",
+        "bodysuitColor": "Red",
+        "shoes": "Strappy sandals",
+        "shoesColor": "Gold",
+        "jewellery": "Sparkling crystal diamond necklace"
+      },
+      "details": "classic red carpet couture glamour with draped silk train and sparkling crystal necklace"
+    },
+    {
+      "name": "Sequin Gala Glamour",
+      "name_de": "Pailletten-Gala Glamour",
+      "fields": {
+        "bodysuit": "Full-length sequin gala gown",
+        "shoes": "Strappy sandals",
+        "shoesColor": "Gold",
+        "jewellery": "Metallic satin evening clutch"
+      },
+      "details": "luminous gala evening look in shimmering hand-beaded sequins and metallic gold clutch"
+    },
+    {
+      "name": "Velvet Mermaid Evening",
+      "name_de": "Samt-Meerjungfrau Abend",
+      "fields": {
+        "bodysuit": "Velvet mermaid evening gown",
+        "bodysuitColor": "Emerald",
+        "shoes": "Pointed-toe pumps",
+        "shoesColor": "Black",
+        "jewellery": "Sparkling crystal diamond necklace"
+      },
+      "details": "opulent emerald velvet mermaid silhouette with off-shoulder neckline and diamond collar"
+    },
+    {
+      "name": "Black Tie Tuxedo Chic",
+      "name_de": "Black-Tie Smoking Chic",
+      "fields": {
+        "top": "Tailored satin tuxedo blazer",
+        "topColor": "Black",
+        "bottom": "High-waist satin tuxedo trousers",
+        "bottomColor": "Black",
+        "shoes": "Stiletto heels",
+        "shoesColor": "Black",
+        "jewellery": "Metallic satin evening clutch"
+      },
+      "details": "sharp androgynous black-tie couture tailoring with lustrous silk satin tuxedo lapels"
+    }
+  ]
+}

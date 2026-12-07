@@ -1,0 +1,64 @@
+{
+  "_comment": [
+    "Wording lab: 7 historical/clerical hat styles from the hat reference sheet",
+    "against the existing top hat control."
+  ],
+  "format": "photoshoot-wortlabor/1",
+  "name": "Historische Hüte",
+  "seeds": [776610, 1401181143, 42],
+  "bildformat": "2:3",
+  "basis": {"von": "beispiel-workflow", "bildausschnitt": "Porträt", "kamera_mit_ausschnitt": true},
+  "gruppen": [
+    {
+      "id": "A",
+      "titel": "Historische Hüte",
+      "slot": "person",
+      "bildausschnitt": "Porträt",
+      "feste": {"pose": {"preset": ["haltung/Stehend", "koerper/Frontal zur Kamera"]}},
+      "zusatz": {"feld": "headwear", "felder": {"free": null}},
+      "kandidaten": [
+        {
+          "id": "hat-bicorne",
+          "label": "Zweispitz",
+          "wortlaut": "a historical navy bicorne two-cornered hat with a tall red feather plume and cockade pinned to the front"
+        },
+        {
+          "id": "hat-tricorne",
+          "label": "Dreispitz",
+          "wortlaut": "a classic 18th-century tricorne three-cornered hat with upturned brim and decorative side cockade rosette"
+        },
+        {
+          "id": "hat-regent",
+          "label": "Pelz-Dreispitz",
+          "wortlaut": "an ornate historical tricorne hat with upturned triangular brim lavishly trimmed with fluffy white fur edging"
+        },
+        {
+          "id": "hat-shako",
+          "label": "Tschako",
+          "wortlaut": "a tall cylindrical historical military shako hat with a front sunburst emblem, braided chin cord and top pompom"
+        },
+        {
+          "id": "hat-pilgrim",
+          "label": "Pilgerhut",
+          "wortlaut": "a classic wide-brimmed black pilgrim capotain hat with a tall flat-topped crown and a large square buckle on the band"
+        },
+        {
+          "id": "hat-saturno",
+          "label": "Saturno",
+          "wortlaut": "a wide-brimmed domed Saturno hat with a ribbon bow and sweeping curved feather tucked into the hatband"
+        },
+        {
+          "id": "hat-clerical",
+          "label": "Klerikerhut",
+          "wortlaut": "a traditional wide-brimmed clerical hat with a low flat-topped rounded crown and simple hatband"
+        },
+        {
+          "id": "hat-kontrolle",
+          "label": "Zylinder",
+          "kontrolle": true,
+          "wortlaut": "a tall black silk top hat"
+        }
+      ]
+    }
+  ]
+}

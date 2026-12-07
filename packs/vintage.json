@@ -1,0 +1,116 @@
+{
+  "format": "photoshoot-presets/1",
+  "name": "Vintage & Classic",
+  "entries": [
+    {
+      "field": "jewellery",
+      "label": "Weiße Satinhandschuhe (kurz)",
+      "en": "Short white satin gloves",
+      "group": "Vintage",
+      "prompt": "short white satin wrist dress gloves"
+    },
+    {
+      "field": "jewellery",
+      "label": "Weiße Opernhandschuhe (Satin)",
+      "en": "White satin opera gloves",
+      "group": "Vintage",
+      "prompt": "elbow-length white satin opera gloves"
+    },
+    {
+      "field": "jewellery",
+      "label": "Perlen-Ohrclips",
+      "en": "Pearl clip-on earrings",
+      "group": "Vintage",
+      "prompt": "classic round white pearl clip-on earrings"
+    },
+    {
+      "field": "jewellery",
+      "label": "Zweireihige Perlenkette",
+      "en": "Double-strand pearl choker",
+      "group": "Vintage",
+      "prompt": "a double-strand white pearl choker necklace"
+    },
+    {
+      "field": "jewellery",
+      "label": "Seiden-Halstuch (Vintage)",
+      "en": "Vintage silk neck scarf",
+      "group": "Vintage",
+      "prompt": "a patterned silk vintage neck scarf tied neatly in a bow"
+    },
+    {
+      "field": "top",
+      "label": "Schluppenbluse (Satin)",
+      "en": "Silk satin pussy-bow blouse",
+      "group": "Vintage",
+      "prompt": "glossy ivory silk satin pussy-bow blouse with long bishop sleeves"
+    },
+    {
+      "field": "top",
+      "label": "Vintage-Cardigan (50er)",
+      "en": "1950s fitted cardigan",
+      "group": "Vintage",
+      "prompt": "fitted 1950s fine-knit cropped cardigan buttoned up the front with three-quarter sleeves"
+    },
+    {
+      "field": "bottom",
+      "label": "Tellerrock 50er (Midi)",
+      "en": "1950s midi swing skirt",
+      "group": "Vintage",
+      "prompt": "high-waisted 1950s midi-length full circle swing skirt with soft pleats and petticoat volume"
+    },
+    {
+      "field": "shoes",
+      "label": "Kitten-Heel-Slingbacks",
+      "en": "Vintage kitten-heel slingbacks",
+      "group": "Vintage",
+      "prompt": "pointed-toe vintage kitten-heel slingback pumps"
+    }
+  ],
+  "outfits": [
+    {
+      "name": "1950s Satin Elegance",
+      "name_de": "50er Satin-Eleganz",
+      "fields": {
+        "top": "Silk satin pussy-bow blouse",
+        "topColor": "Cream",
+        "bottom": "1950s midi swing skirt",
+        "bottomColor": "Black",
+        "hosiery": "Seamed stockings",
+        "shoes": "Vintage kitten-heel slingbacks",
+        "shoesColor": "Black",
+        "jewellery": "Double-strand pearl choker"
+      },
+      "details": "classic 1950s editorial silhouette with cinched waist and timeless glamour"
+    },
+    {
+      "name": "Vintage Opera Gala",
+      "name_de": "Vintage Opern-Gala",
+      "fields": {
+        "top": "Sweetheart corset",
+        "topColor": "Burgundy",
+        "bottom": "Bias-cut midi skirt",
+        "bottomColor": "Burgundy",
+        "bottomMaterial": "Satin",
+        "shoes": "Vintage kitten-heel slingbacks",
+        "shoesColor": "Black",
+        "jewellery": "White satin opera gloves"
+      },
+      "details": "old-Hollywood evening styling with rich satin drape and formal opera gloves"
+    },
+    {
+      "name": "1950s Café Chic",
+      "name_de": "50er Café-Chic",
+      "fields": {
+        "top": "1950s fitted cardigan",
+        "topColor": "Dusty rose",
+        "bottom": "Pencil skirt",
+        "bottomColor": "Black",
+        "shoes": "Vintage kitten-heel slingbacks",
+        "shoesColor": "Black",
+        "eyewear": "Cat-eye glasses",
+        "jewellery": "Vintage silk neck scarf"
+      },
+      "details": "refined 1950s daytime street style with crisp scarf bow and cat-eye frames"
+    }
+  ]
+}

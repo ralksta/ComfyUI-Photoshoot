@@ -1,0 +1,265 @@
+{
+  "format": "photoshoot-presets/1",
+  "name": "Kawaii & Japan",
+  "entries": [
+    {
+      "field": "headwear",
+      "label": "Maid-Haarband (Spitze)",
+      "en": "Lace maid headband",
+      "group": "Kawaii & Japan",
+      "prompt": "a white frilled lace maid headband"
+    },
+    {
+      "field": "headwear",
+      "label": "Rüschenhaube (Bonnet)",
+      "en": "Ruffled lace bonnet",
+      "group": "Kawaii & Japan",
+      "prompt": "a cream lace-trimmed ruffled bonnet with satin ribbon ties"
+    },
+    {
+      "field": "headwear",
+      "label": "Große Haarschleife",
+      "en": "Oversized satin hair bow",
+      "group": "Kawaii & Japan",
+      "prompt": "a large pastel pink satin hair bow"
+    },
+    {
+      "field": "headwear",
+      "label": "Plüsch-Hasenohren",
+      "en": "Plush bunny ears headband",
+      "group": "Kawaii & Japan",
+      "prompt": "a soft white plush bunny ears headband"
+    },
+    {
+      "field": "headwear",
+      "label": "Katzenohren mit Glöckchen",
+      "en": "Cat ears with bell",
+      "group": "Kawaii & Japan",
+      "prompt": "a black cat ears headband with a small gold bell"
+    },
+    {
+      "field": "headwear",
+      "label": "Decora-Haarspangen",
+      "en": "Decora star & heart clips",
+      "group": "Kawaii & Japan",
+      "prompt": "a cluster of colorful plastic kawaii hair clips with stars and hearts"
+    },
+    {
+      "field": "shoes",
+      "label": "Plateau-Mary-Janes",
+      "en": "Platform Mary Janes",
+      "group": "Kawaii & Japan",
+      "prompt": "chunky platform Mary Jane shoes with a round toe and a buckle strap"
+    },
+    {
+      "field": "shoes",
+      "label": "Rocking-Horse-Schuhe",
+      "en": "Rocking horse platforms",
+      "group": "Kawaii & Japan",
+      "prompt": "wooden-sole rocking horse platform shoes with satin ribbon ties"
+    },
+    {
+      "field": "shoes",
+      "label": "Transparente Pastell-Plateaus",
+      "en": "Pastel jelly platforms",
+      "group": "Kawaii & Japan",
+      "prompt": "clear jelly platform sandals in pastel lilac"
+    },
+    {
+      "field": "shoes",
+      "label": "Rüschen-Schnürstiefel",
+      "en": "Ruffled lace-up boots",
+      "group": "Kawaii & Japan",
+      "prompt": "lace-up platform boots with a ruffled top and a satin bow"
+    },
+    {
+      "field": "shoes",
+      "label": "Geta (Holzsandalen)",
+      "en": "Wooden geta sandals",
+      "group": "Kawaii & Japan",
+      "prompt": "traditional Japanese wooden geta sandals with red fabric thongs"
+    },
+    {
+      "field": "shoes",
+      "label": "Zori",
+      "en": "Traditional zori sandals",
+      "group": "Kawaii & Japan",
+      "prompt": "traditional Japanese flat zori sandals with white fabric thongs"
+    },
+    {
+      "field": "hosiery",
+      "label": "Rüschensöckchen weiß",
+      "en": "White frilly ankle socks",
+      "group": "Kawaii & Japan",
+      "prompt": "white frilly lace-trimmed ankle socks"
+    },
+    {
+      "field": "hosiery",
+      "label": "Overknees mit Schleife",
+      "en": "Bow-top over-knee socks",
+      "group": "Kawaii & Japan",
+      "prompt": "white over-the-knee socks with small satin bows at the top"
+    },
+    {
+      "field": "hosiery",
+      "label": "Gestreifte Overknees",
+      "en": "Pastel striped over-knees",
+      "group": "Kawaii & Japan",
+      "prompt": "pastel pink and white striped over-the-knee socks"
+    },
+    {
+      "field": "hosiery",
+      "label": "Leg Warmers Pastell",
+      "en": "Pastel knit leg warmers",
+      "group": "Kawaii & Japan",
+      "prompt": "chunky knit pastel pink leg warmers"
+    },
+    {
+      "field": "jewellery",
+      "label": "Glöckchen-Choker",
+      "en": "Velvet bell choker",
+      "group": "Kawaii & Japan",
+      "prompt": "a pink velvet choker with a small gold bell"
+    },
+    {
+      "field": "jewellery",
+      "label": "Schleifen-Choker",
+      "en": "Satin bow choker",
+      "group": "Kawaii & Japan",
+      "prompt": "a black satin ribbon choker with a small bow"
+    },
+    {
+      "field": "jewellery",
+      "label": "Spitzenhandschuhe kurz",
+      "en": "Short white lace gloves",
+      "group": "Kawaii & Japan",
+      "prompt": "short white lace wrist gloves with frilled cuffs"
+    },
+    {
+      "field": "jewellery",
+      "label": "Herz-Täschchen",
+      "en": "Pastel heart handbag",
+      "group": "Kawaii & Japan",
+      "prompt": "a small pastel pink heart-shaped handbag"
+    },
+    {
+      "field": "jewellery",
+      "label": "Plüsch-Rucksack",
+      "en": "Plush bunny backpack",
+      "group": "Kawaii & Japan",
+      "prompt": "a small plush bunny backpack"
+    },
+    {
+      "field": "jewellery",
+      "label": "Spitzen-Sonnenschirm (Parasol)",
+      "en": "White lace parasol",
+      "group": "Kawaii & Japan",
+      "prompt": "holding a white lace parasol"
+    },
+    {
+      "field": "jewellery",
+      "label": "Pfoten-Handschuhe",
+      "en": "Plush cat paw gloves",
+      "group": "Kawaii & Japan",
+      "prompt": "fluffy white plush cat paw gloves"
+    },
+    {
+      "field": "bodysuit",
+      "label": "Kigurumi Hase",
+      "en": "Bunny kigurumi onesie",
+      "group": "Kawaii & Japan",
+      "prompt": "a soft white plush bunny kigurumi onesie pajama with a hood and long ears"
+    },
+    {
+      "field": "bodysuit",
+      "label": "Kigurumi Bär",
+      "en": "Bear kigurumi onesie",
+      "group": "Kawaii & Japan",
+      "prompt": "a soft brown plush bear kigurumi onesie pajama with a hood and round ears"
+    },
+    {
+      "field": "top",
+      "label": "Matrosen-Bluse (Pastell)",
+      "en": "Pastel sailor collar blouse",
+      "group": "Kawaii & Japan",
+      "prompt": "Japanese sailor-collar blouse with crisp contrast trim and a tied ribbon bow at the front"
+    },
+    {
+      "field": "top",
+      "label": "Lolita-Rüschenbluse",
+      "en": "Frilled Lolita lace blouse",
+      "group": "Kawaii & Japan",
+      "prompt": "short puff-sleeve Lolita cotton blouse with scalloped lace collar and pintuck pleats"
+    },
+    {
+      "field": "bottom",
+      "label": "Lolita-Trägerrock",
+      "en": "Puffy Lolita jumper skirt",
+      "group": "Kawaii & Japan",
+      "prompt": "high-waisted bell-shaped Lolita skirt with wide lace-trimmed hem, petticoat puff and ribbon bows"
+    },
+    {
+      "field": "bodysuit",
+      "label": "Yukata (Sommerkimono)",
+      "en": "Floral summer yukata",
+      "group": "Kawaii & Japan",
+      "prompt": "traditional Japanese cotton summer yukata kimono wrapped with a wide tied obi sash"
+    }
+  ],
+  "outfits": [
+    {
+      "name": "Sweet Lolita",
+      "name_de": "Sweet Lolita",
+      "fields": {
+        "top": "Frilled Lolita lace blouse",
+        "topColor": "White",
+        "bottom": "Puffy Lolita jumper skirt",
+        "bottomColor": "Pastel pink",
+        "hosiery": "Bow-top over-knee socks",
+        "shoes": "Platform Mary Janes",
+        "shoesColor": "White",
+        "headwear": "Ruffled lace bonnet",
+        "jewellery": "Pastel heart handbag"
+      },
+      "details": "sweet Japanese Lolita fashion with delicate lace trim and pastel ribbon accents"
+    },
+    {
+      "name": "Harajuku Sailor",
+      "name_de": "Harajuku Sailor",
+      "fields": {
+        "top": "Pastel sailor collar blouse",
+        "topColor": "Pastel blue",
+        "bottom": "Pleated mini skirt",
+        "bottomColor": "White",
+        "hosiery": "White frilly ankle socks",
+        "shoes": "Platform Mary Janes",
+        "shoesColor": "Black",
+        "headwear": "Oversized satin hair bow",
+        "jewellery": "Velvet bell choker"
+      },
+      "details": "playful Tokyo Harajuku street style with crisp pleats and playful bow accents"
+    },
+    {
+      "name": "Summer Matsuri",
+      "name_de": "Sommer-Matsuri",
+      "fields": {
+        "bodysuit": "Floral summer yukata",
+        "bodysuitColor": "Pastel pink",
+        "shoes": "Wooden geta sandals",
+        "headwear": "Decora star & heart clips"
+      },
+      "details": "Japanese summer festival yukata look with patterned obi sash and wooden sandals"
+    },
+    {
+      "name": "Cozy Bunny Kigurumi",
+      "name_de": "Kuschel-Kigurumi Hase",
+      "fields": {
+        "bodysuit": "Bunny kigurumi onesie",
+        "bodysuitColor": "White",
+        "hosiery": "Pastel knit leg warmers",
+        "shoes": "Socks only"
+      },
+      "details": "cozy oversized Japanese plush kigurumi loungewear look"
+    }
+  ]
+}
