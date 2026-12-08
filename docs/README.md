@@ -18,8 +18,10 @@ cover what everything means.
 
 | File | Used in | Shows |
 |---|---|---|
-| `banner.png` | README, at the top | Header: the logo and two photos on the left (kept from 2.5.0), on the right two photos of the Joy series and two node cards - the Wardrobe with its Evening mannequin and the Series node with the Outfit axis and contact sheet (`banner_26.py` in the doc workspace) |
-| `logo.svg` | in the banner | Wordmark with a contact-sheet motif, one frame exposed. Adapts to light and dark themes |
+| `banner.png` | README, at the top | Editorial Darkroom 35mm contact-sheet hero banner (`1344×435`): Photoshoot emblem & wordmark on the left, four non-overlapping Joy-series framings (*Wide → Full-Body → Medium → Close-up*) on the right with `#f66744` active viewfinder highlight |
+| `social-preview.png` | GitHub repository social preview (`1280×640`) | OpenGraph share card in 2:1 Editorial Darkroom styling with tagline, feature pills, and a staggered 3-frame contact-sheet cascade (excluded from the registry package by `.comfyignore`) |
+| `icon.svg` | Comfy Registry (`pyproject.toml`) | Square `128×128` anodized darkroom contact-sheet emblem with viewfinder corner ticks and `#f66744` exposed portrait frame |
+| `logo.svg` | brand wordmark | Horizontal contact-sheet lockup with viewfinder ticks, `#f66744` coral accent rule, and automatic light/dark theme adaptation |
 | `workflow.jpg` | README, under the introduction | The example workflow's *Who*, *Look* and *The shoot* frames: a Wardrobe with three outfits (Evening open, its mannequin preview), the Person, scene, light and style, and the Series node with the contact sheet of an 8-photo Joy series in three outfits. Shot at 100 % in a large window and cropped clear of the toolbar, the queue panel and the minimap |
 | `photoshoot.png` | README, "The photoshoot" | The Series node: brand strip, count and start number, recipes, start button, the seven axis switches (*wide → close*, *mood arc · Joy*, *3 outfits · in blocks*), contact sheet of the Joy series in three outfits with their colour stripes, photo 8 open with its four takes, marked as favourite |
 | `wardrobe.png` | README, "Dressing her: the Wardrobe" | A Wardrobe node with three outfits (Casual, Evening, Summer; the example workflow ships one), Evening tab open: the tabs, the rendered mannequin preview, the Clothing section with colour buttons, the assembled sentence. Render the three outfit previews first (Series node, Outfit axis) |
