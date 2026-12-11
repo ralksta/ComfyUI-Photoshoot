@@ -1,0 +1,120 @@
+{
+  "format": "photoshoot-presets/1",
+  "name": "Y2K & Urban Streetwear",
+  "entries": [
+    {
+      "field": "top",
+      "label": "Y2K-Crop-Hoodie",
+      "en": "Y2K zip crop hoodie",
+      "group": "Streetwear & Y2K",
+      "prompt": "cropped zip-up fleece Y2K hoodie sweatshirt with raw-hem waist and drawstring hood"
+    },
+    {
+      "field": "top",
+      "label": "Track-Jacket Retro",
+      "en": "Retro striped track jacket",
+      "group": "Streetwear & Y2K",
+      "prompt": "retro nylon athletic zip-up track jacket with double sleeve stripes and stand collar"
+    },
+    {
+      "field": "top",
+      "label": "Baby-Tee Grafik",
+      "en": "Y2K graphic baby tee",
+      "group": "Streetwear & Y2K",
+      "prompt": "snug cropped Y2K cotton baby tee t-shirt with retro graphic chest print and contrast ringer trim"
+    },
+    {
+      "field": "bottom",
+      "label": "Baggy-Cargo-Hose",
+      "en": "Baggy Y2K cargo pants",
+      "group": "Streetwear & Y2K",
+      "prompt": "low-rise wide-leg baggy cotton Y2K parachute cargo trousers with oversized flap pockets and drawstring hems"
+    },
+    {
+      "field": "bottom",
+      "label": "Y2K-Denim-Mini",
+      "en": "Y2K low-rise denim mini",
+      "group": "Streetwear & Y2K",
+      "prompt": "low-rise distressed vintage wash Y2K denim mini skirt with wide belt loops and frayed hem"
+    },
+    {
+      "field": "bottom",
+      "label": "Falten-Cargo-Mini",
+      "en": "Pleated cargo mini skirt",
+      "group": "Streetwear & Y2K",
+      "prompt": "low-rise pleated twill utility cargo mini skirt with side flap pockets and D-ring belt"
+    },
+    {
+      "field": "headwear",
+      "label": "Strick-Bucket-Hat",
+      "en": "Knit crochet bucket hat",
+      "group": "Streetwear & Y2K",
+      "prompt": "a textured chunky knit Y2K crochet bucket hat with wide floppy brim"
+    },
+    {
+      "field": "jewellery",
+      "label": "Schulter-Baguette-Tasche",
+      "en": "Y2K shoulder baguette bag",
+      "group": "Streetwear & Y2K",
+      "prompt": "a compact Y2K glossy faux-leather shoulder baguette handbag with silver buckle"
+    }
+  ],
+  "outfits": [
+    {
+      "name": "Y2K Cargo Street",
+      "name_de": "Y2K Cargo Street",
+      "fields": {
+        "top": "Y2K graphic baby tee",
+        "topColor": "White",
+        "bottom": "Baggy Y2K cargo pants",
+        "bottomColor": "Beige",
+        "shoes": "Chunky sneakers",
+        "shoesColor": "White",
+        "jewellery": "Y2K shoulder baguette bag"
+      },
+      "details": "authentic early-2000s streetwear silhouette with fitted baby tee and baggy parachute cargo pants"
+    },
+    {
+      "name": "Retro Track Glam",
+      "name_de": "Retro Track Glam",
+      "fields": {
+        "top": "Retro striped track jacket",
+        "topColor": "Navy",
+        "bottom": "Y2K low-rise denim mini",
+        "shoes": "Platform heels",
+        "shoesColor": "White",
+        "jewellery": "Hoops"
+      },
+      "details": "sporty Y2K mashup combining vintage nylon track jacket with low-rise denim mini"
+    },
+    {
+      "name": "Tokyo Street Layered",
+      "name_de": "Tokyo Street Layered",
+      "fields": {
+        "top": "Y2K zip crop hoodie",
+        "topColor": "Grey",
+        "bottom": "Pleated cargo mini skirt",
+        "bottomColor": "Black",
+        "hosiery": "Knee-high socks",
+        "hosieryColor": "White",
+        "shoes": "Chunky sneakers",
+        "shoesColor": "Black",
+        "headwear": "Knit crochet bucket hat"
+      },
+      "details": "layered urban street style with cropped zip hoodie, utility pleats and crochet bucket hat"
+    },
+    {
+      "name": "Clean Baby-Tee Denim",
+      "name_de": "Clean Baby-Tee Denim",
+      "fields": {
+        "top": "Y2K graphic baby tee",
+        "topColor": "Pastel pink",
+        "bottom": "Y2K low-rise denim mini",
+        "shoes": "Sneakers",
+        "shoesColor": "White",
+        "eyewear": "Sunglasses"
+      },
+      "details": "casual Y2K sunny street look with pastel baby tee, denim mini and retro sunglasses"
+    }
+  ]
+}

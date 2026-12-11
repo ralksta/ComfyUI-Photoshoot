@@ -1,0 +1,216 @@
+{
+  "_comment": [
+    "Wording lab: 12 corset cuts (Group A) and 10 lingerie pieces (Groups B-D)",
+    "from the Corset Styles and Lingerie Styles charts."
+  ],
+  "format": "photoshoot-wortlabor/1",
+  "name": "Korsetts & Dessous",
+  "seeds": [776610, 1401181143, 42],
+  "bildformat": "2:3",
+  "basis": {"von": "beispiel-workflow", "bildausschnitt": "Halbtotale", "kamera_mit_ausschnitt": true},
+  "gruppen": [
+    {
+      "id": "A",
+      "titel": "Korsetts",
+      "slot": "person",
+      "bildausschnitt": "Halbtotale",
+      "feste": {"pose": {"preset": ["haltung/Stehend", "koerper/Frontal zur Kamera"]}},
+      "zusatz": {
+        "feld": "top",
+        "felder": {
+          "topColor": "burgundy",
+          "bottom": "high-waisted knee-length pencil skirt",
+          "bottomColor": "black",
+          "free": null
+        }
+      },
+      "kandidaten": [
+        {
+          "id": "korsett-asym",
+          "label": "Asymmetrisches Korsett",
+          "wortlaut": "asymmetric one-shoulder boned corset with a single buckled shoulder strap and side buckle closures"
+        },
+        {
+          "id": "korsett-peplum",
+          "label": "Peplum-Korsett",
+          "wortlaut": "boned sweetheart overbust corset with a flared ruffled peplum skirt hem below the waist"
+        },
+        {
+          "id": "korsett-underbust",
+          "label": "Unterbrustkorsett",
+          "wortlaut": "structured underbust waist-cincher corset sitting just below the bust with vertical boning, worn over a plain fitted white shirt"
+        },
+        {
+          "id": "korsett-offshoulder",
+          "label": "Off-Shoulder-Korsett",
+          "wortlaut": "off-the-shoulder boned corset with scalloped ruffled sleeve bands draped across the upper arms"
+        },
+        {
+          "id": "korsett-boned",
+          "label": "Stäbchenkorsett",
+          "wortlaut": "classic structured Victorian boned corset with prominent vertical boning channels and front busk clasps"
+        },
+        {
+          "id": "korsett-halter",
+          "label": "Neckholder-Korsett",
+          "wortlaut": "halter-neck boned corset with sweetheart cups and wide straps tied in a bow behind the neck"
+        },
+        {
+          "id": "korsett-sweetheart",
+          "label": "Sweetheart-Korsett",
+          "wortlaut": "strapless boned corset with a pronounced curved sweetheart neckline edged in delicate lace"
+        },
+        {
+          "id": "korsett-laceup",
+          "label": "Schnürkorsett vorn",
+          "wortlaut": "boned corset featuring full crisscross ribbon lace-up fastening down the center front"
+        },
+        {
+          "id": "korsett-longline",
+          "label": "Longline-Korsett",
+          "wortlaut": "extra-long longline boned corset extending smoothly down past the waist over the upper hips"
+        },
+        {
+          "id": "korsett-strapless",
+          "label": "Trägerloses Korsett",
+          "wortlaut": "minimalist strapless boned corset with a straight horizontal top edge across the bust"
+        },
+        {
+          "id": "korsett-bustier",
+          "label": "Bustier-Korsett",
+          "wortlaut": "structured strapless bustier corset with defined underwire cups, lace trim and a pointed front hem"
+        },
+        {
+          "id": "korsett-overbust",
+          "label": "Überbrustkorsett",
+          "wortlaut": "classic full-coverage overbust boned corset rising high over the bust with lace trim and front busk clasps"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "titel": "Dessous Oberteile",
+      "slot": "person",
+      "bildausschnitt": "Ganzkörper",
+      "feste": {"pose": {"preset": ["haltung/Stehend", "koerper/Frontal zur Kamera"]}},
+      "zusatz": {
+        "feld": "top",
+        "felder": {
+          "topColor": "navy blue",
+          "bottom": null,
+          "bottomColor": null,
+          "hosiery": "bare legs",
+          "hosieryColor": null,
+          "shoes": "barefoot",
+          "shoesColor": null,
+          "free": null
+        }
+      },
+      "kandidaten": [
+        {
+          "id": "ling-bustier",
+          "label": "Spitzen-Bustier",
+          "person_felder": {"bottom": "sheer floral lace boy shorts", "bottomColor": "navy blue"},
+          "wortlaut": "sheer floral lace bustier lingerie top with thin shoulder straps, visible boning and scalloped edges"
+        },
+        {
+          "id": "ling-bra",
+          "label": "Spitzen-BH",
+          "person_felder": {"bottom": "sheer floral lace boy shorts", "bottomColor": "navy blue"},
+          "wortlaut": "delicate sheer floral lace underwire bra with thin straps and scalloped cup edges"
+        },
+        {
+          "id": "ling-balconette",
+          "label": "Satin-Balconette-BH",
+          "person_felder": {"bottom": "satin sleep shorts with scalloped floral lace hem", "bottomColor": "navy blue"},
+          "wortlaut": "glossy satin balconette bra with wide-set straps, half-cup horizontal neckline and delicate lace trim"
+        },
+        {
+          "id": "ling-babydoll",
+          "label": "Babydoll",
+          "wortlaut": "sheer flowing lace-trimmed babydoll nightie flaring softly from under the fitted bust to upper-thigh length"
+        },
+        {
+          "id": "ling-chemise",
+          "label": "Chemise",
+          "wortlaut": "silky satin chemise slip nightgown with thin spaghetti straps and floral lace trim along the bust and short hem"
+        },
+        {
+          "id": "ling-robe",
+          "label": "Spitzen-Morgenmantel",
+          "wortlaut": "translucent sheer floral lace kimono robe with wide flared sleeves tied at the waist with a satin ribbon sash"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "titel": "Dessous Unterteile",
+      "slot": "person",
+      "bildausschnitt": "Ganzkörper",
+      "feste": {"pose": {"preset": ["haltung/Stehend", "koerper/Frontal zur Kamera"]}},
+      "zusatz": {
+        "feld": "bottom",
+        "felder": {
+          "top": "delicate sheer floral lace underwire bra",
+          "topColor": "navy blue",
+          "bottomColor": "navy blue",
+          "hosiery": "bare legs",
+          "hosieryColor": null,
+          "shoes": "barefoot",
+          "shoesColor": null,
+          "free": null
+        }
+      },
+      "kandidaten": [
+        {
+          "id": "ling-satin-shorts",
+          "label": "Satin-Shorts",
+          "wortlaut": "short silky satin sleep shorts with an elastic ribbon-tie waist and floral lace scalloped hems"
+        },
+        {
+          "id": "ling-lace-thong",
+          "label": "Spitzen-Tanga",
+          "wortlaut": "delicate sheer floral lace thong with thin double side straps and tiny bows"
+        },
+        {
+          "id": "ling-boyshorts",
+          "label": "Spitzen-Boyshorts",
+          "wortlaut": "fitted sheer floral lace boy shorts with scalloped lace leg openings"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "titel": "Spitzen-Strapsgürtel",
+      "slot": "person",
+      "bildausschnitt": "Ganzkörper",
+      "feste": {"pose": {"preset": ["haltung/Stehend", "koerper/Frontal zur Kamera"]}},
+      "zusatz": {
+        "feld": "hosiery",
+        "felder": {
+          "top": "delicate sheer floral lace underwire bra",
+          "topColor": "navy blue",
+          "bottom": "sheer floral lace boy shorts",
+          "bottomColor": "navy blue",
+          "hosieryColor": "navy blue",
+          "shoes": "stiletto high heels",
+          "shoesColor": "black",
+          "free": null
+        }
+      },
+      "kandidaten": [
+        {
+          "id": "ling-garter-a",
+          "label": "Spitzen-Strapsgürtel",
+          "wortlaut": "delicate floral lace garter belt with four thin ribbon suspender straps clipped to sheer thigh-high stockings"
+        },
+        {
+          "id": "ling-garter-k",
+          "label": "Strümpfe mit Strapsen",
+          "kontrolle": true,
+          "wortlaut": "stockings held by a suspender belt"
+        }
+      ]
+    }
+  ]
+}

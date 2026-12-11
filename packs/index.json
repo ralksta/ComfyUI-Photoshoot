@@ -1,0 +1,103 @@
+{
+  "format": "photoshoot-pack-catalog/1",
+  "repo": "https://github.com/phareworks/ComfyUI-Photoshoot",
+  "share_url": "https://github.com/phareworks/ComfyUI-Photoshoot/discussions",
+  "packs": [
+    {
+      "id": "aerobic_80er",
+      "file": "aerobic_80er.json",
+      "name": "80s Gym Aerobics",
+      "name_de": "80er Gym Aerobic",
+      "tagline": "3 complete 80s workouts + headband, sweatbands, sweatshirt, sneakers, leg warmers & gym studio.",
+      "tagline_de": "3 komplette 80er-Outfits + Stirnband, Schweißbänder, Sweatshirt, Sneaker, Stulpen & Gym-Studio.",
+      "tags": ["retro", "sport", "80s", "outfits"],
+      "author": "@phareworks",
+      "entries": 7,
+      "outfits": 3
+    },
+    {
+      "id": "uniformen",
+      "file": "uniformen.json",
+      "name": "Uniforms & Aviation",
+      "name_de": "Uniformen & Luftfahrt",
+      "tagline": "3 full uniform outfits (Police, Pilot, Flight Attendant) + shirts, blazers, trousers & caps.",
+      "tagline_de": "3 komplette Uniform-Outfits (Polizei, Pilot, Stewardess) + Hemden, Blazer, Hose & Mützen.",
+      "tags": ["uniform", "aviation", "outfits"],
+      "author": "@phareworks",
+      "entries": 10,
+      "outfits": 3
+    },
+    {
+      "id": "vintage",
+      "file": "vintage.json",
+      "name": "Vintage & Classic",
+      "name_de": "Vintage & Klassik",
+      "tagline": "3 1950s outfits (Satin Elegance, Opera Gala, Café Chic) + swing skirt, slingbacks & satin gloves.",
+      "tagline_de": "3 50er-Outfits (Satin-Eleganz, Opern-Gala, Café-Chic) + Tellerrock, Slingbacks & Opernhandschuhe.",
+      "tags": ["vintage", "editorial", "outfits"],
+      "author": "@phareworks",
+      "entries": 9,
+      "outfits": 3
+    },
+    {
+      "id": "kawaii",
+      "file": "kawaii.json",
+      "name": "Kawaii & Japan",
+      "name_de": "Kawaii & Japan",
+      "tagline": "4 complete looks (Sweet Lolita, Harajuku Sailor, Matsuri, Kigurumi) + 29 themed pieces.",
+      "tagline_de": "4 komplette Looks (Sweet Lolita, Harajuku Sailor, Matsuri, Kigurumi) + 29 Themen-Teile.",
+      "tags": ["kawaii", "street", "outfits"],
+      "author": "@phareworks",
+      "entries": 29,
+      "outfits": 4
+    },
+    {
+      "id": "maenner",
+      "file": "maenner.json",
+      "name": "Menswear Essentials",
+      "name_de": "Herren-Grundausstattung",
+      "tagline": "3 complete menswear outfits (Gentleman, Smart Casual, Retro) + blazer, shirts, trousers & shoes.",
+      "tagline_de": "3 komplette Herren-Outfits (Gentleman, Smart Casual, Retro) + Blazer, Hemden, Hosen & Schuhe.",
+      "tags": ["menswear", "formal", "outfits"],
+      "author": "@phareworks",
+      "entries": 26,
+      "outfits": 3
+    },
+    {
+      "id": "streetwear_y2k",
+      "file": "streetwear_y2k.json",
+      "name": "Y2K & Urban Streetwear",
+      "name_de": "Y2K & Urban Streetwear",
+      "tagline": "4 Y2K street looks (Cargo, Retro Track, Tokyo Layered, Baby-Tee) + cargo pants, denim mini & bucket hat.",
+      "tagline_de": "4 Y2K-Street-Looks (Cargo, Track, Tokyo Layered, Baby-Tee) + Cargohose, Denim-Mini & Bucket-Hat.",
+      "tags": ["streetwear", "y2k", "casual", "outfits"],
+      "author": "@phareworks",
+      "entries": 8,
+      "outfits": 4
+    },
+    {
+      "id": "gothic_editorial",
+      "file": "gothic_editorial.json",
+      "name": "Dark Gothic & Editorial",
+      "name_de": "Dark Gothic & Editorial",
+      "tagline": "4 editorial dark looks (Blazer, Romantic Velvet, Modern Witch, Noir Street) + velvet coat, lace blouse & hat.",
+      "tagline_de": "4 Editorial-Gothic-Looks (Blazer, Samt, Modern Witch, Noir) + Wollmantel, Spitzenbluse & Hexenhut.",
+      "tags": ["gothic", "editorial", "outfits"],
+      "author": "@phareworks",
+      "entries": 8,
+      "outfits": 4
+    },
+    {
+      "id": "evening_couture",
+      "file": "evening_couture.json",
+      "name": "Red Carpet & Couture",
+      "name_de": "Red Carpet & Couture",
+      "tagline": "4 black-tie couture looks (Red Carpet, Sequin Gala, Velvet Mermaid, Tuxedo Chic) + gowns, tuxedo & clutch.",
+      "tagline_de": "4 Couture-Galalooks (Red Carpet, Pailletten, Samt-Meerjungfrau, Smoking) + Roben, Smoking & Clutch.",
+      "tags": ["couture", "evening", "formal", "outfits"],
+      "author": "@phareworks",
+      "entries": 8,
+      "outfits": 4
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "_comment": [
+    "Wording lab: 3 missing postures from the Pose References sheet",
+    "(Arched Kneel, Open Sit, Relaxed Sit) against bare-word controls."
+  ],
+  "format": "photoshoot-wortlabor/1",
+  "name": "Neue Haltungen",
+  "seeds": [776610, 1401181143, 42],
+  "bildformat": "2:3",
+  "basis": {"von": "beispiel-workflow", "bildausschnitt": "Ganzkörper", "kamera_mit_ausschnitt": true},
+  "gruppen": [
+    {
+      "id": "A",
+      "titel": "Neue Haltungen",
+      "slot": "pose",
+      "bildausschnitt": "Ganzkörper",
+      "zusatz": {"feld": "haltung", "preset": ["koerper/Frontal zur Kamera"]},
+      "kandidaten": [
+        {
+          "id": "arched-kneel-a",
+          "label": "Kniend, Hohlkreuz gestützt",
+          "wortlaut": "kneeling on the floor with a deeply arched back, chest pushed forward, both hands planted flat on the floor in front of her knees, head tilted back looking upward"
+        },
+        {
+          "id": "arched-kneel-k",
+          "label": "Kniend, Hohlkreuz gestützt",
+          "kontrolle": true,
+          "wortlaut": "kneeling with arched back"
+        },
+        {
+          "id": "open-sit-a",
+          "label": "Offener Bodensitz",
+          "wortlaut": "sitting on the floor facing the camera with both knees bent up and legs spread wide apart, feet flat on the floor, leaning slightly forward with both hands resting flat on the floor between her legs"
+        },
+        {
+          "id": "open-sit-k",
+          "label": "Offener Bodensitz",
+          "kontrolle": true,
+          "wortlaut": "sitting on the floor with legs spread wide"
+        },
+        {
+          "id": "relaxed-sit-a",
+          "label": "Lässiger Bodensitz",
+          "wortlaut": "sitting casually on the floor facing forward, one knee raised upright with her forearm resting lazily across the raised knee, her other leg folded flat on the floor, leaning slightly back on her opposite hand planted behind her"
+        },
+        {
+          "id": "relaxed-sit-k",
+          "label": "Lässiger Bodensitz",
+          "kontrolle": true,
+          "wortlaut": "sitting relaxed on the floor"
+        }
+      ]
+    }
+  ]
+}

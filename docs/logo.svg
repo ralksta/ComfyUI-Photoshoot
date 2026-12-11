@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" width="560" height="140"
+     role="img" aria-label="Photoshoot">
+  <title>Photoshoot</title>
+
+  <!-- GitHub embeds SVG via <img> without currentColor, so adapt the wordmark
+       explicitly to light and dark themes. -->
+  <style>
+    .wort { fill: #1b1d21; }
+    .sub  { fill: #696f7a; }
+    .frm  { stroke: #767c87; }
+    @media (prefers-color-scheme: dark) {
+      .wort { fill: #f4f5f7; }
+      .sub  { fill: #8a8f98; }
+      .frm  { stroke: #8a8f98; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="coral" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#ff8362"/>
+      <stop offset="68%" stop-color="#f66744"/>
+      <stop offset="100%" stop-color="#dc5130"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Asymmetric 4-frame contact sheet motif: varying aspect ratios matching
+       framing-coupled shoots, with one active exposed frame in #f66744. -->
+  <g transform="translate(14 22)">
+    <g fill="none" class="frm" stroke-width="2.8" stroke-linejoin="round">
+      <rect x="0"  y="0"  width="34" height="46" rx="4.5"/>
+      <rect x="0"  y="54" width="46" height="34" rx="4.5"/>
+      <rect x="54" y="54" width="34" height="34" rx="4.5"/>
+    </g>
+    <!-- Subtle inner viewfinder corner ticks -->
+    <g fill="none" class="frm" stroke-width="1.2" stroke-linecap="round" opacity="0.6">
+      <path d="M5 10 V5 H10 M24 5 H29 V10 M5 36 V41 H10 M24 41 H29 V36"/>
+      <path d="M5 64 V59 H10 M36 59 H41 V64 M5 78 V83 H10 M36 83 H41 V78"/>
+      <path d="M59 64 V59 H64 M78 59 H83 V64 M59 78 V83 H64 M78 83 H83 V78"/>
+    </g>
+
+    <!-- Active exposed frame -->
+    <rect x="42" y="0" width="46" height="46" rx="5" fill="url(#coral)"/>
+    <path d="M47.5 12 V6 H53.5 M76.5 6 H82.5 V12 M47.5 34 V40 H53.5 M76.5 40 H82.5 V34"
+          fill="none" stroke="#1b1d21" stroke-width="1.5" stroke-linecap="round" opacity="0.52"/>
+    <g fill="#1b1d21">
+      <path d="M65 10 c-4.4 0-7.5 3.2-7.5 7.8 c0 3.9 2.2 7.3 4.6 8.6 v2.4 h5.8 v-2.4 c2.4-1.3 4.6-4.7 4.6-8.6 c0-4.6-3.1-7.8-7.5-7.8 z"/>
+      <path d="M50.2 40.8 c0.6-6.5 6.6-10.6 14.8-10.6 s14.2 4.1 14.8 10.6 c0.1 1-0.6 1.5-1.5 1.5 H51.7 c-0.9 0-1.6-0.5-1.5-1.5 z"/>
+    </g>
+  </g>
+
+  <text x="122" y="68" font-family="'Inter', 'Ubuntu', 'Segoe UI', 'DejaVu Sans', sans-serif"
+        font-size="48" font-weight="700" class="wort" letter-spacing="-0.8">
+    Photoshoot
+  </text>
+  <rect x="124" y="82" width="44" height="3" rx="1.5" fill="#f66744"/>
+  <text x="124" y="108" font-family="'Inter', 'Ubuntu', 'Segoe UI', 'DejaVu Sans', sans-serif"
+        font-size="15.5" font-weight="400" class="sub" letter-spacing="0.4">
+    one person · a whole series · ComfyUI
+  </text>
+</svg>

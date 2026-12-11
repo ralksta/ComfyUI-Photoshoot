@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"
+     role="img" aria-label="Photoshoot">
+  <title>Photoshoot</title>
+  <defs>
+    <!-- Matte anodized darkroom body -->
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#262930"/>
+      <stop offset="55%" stop-color="#1b1d21"/>
+      <stop offset="100%" stop-color="#131519"/>
+    </linearGradient>
+    <!-- Subtle brushed rim highlight -->
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b717c" stop-opacity="0.75"/>
+      <stop offset="35%" stop-color="#3a3f49" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0d0e11" stop-opacity="0.8"/>
+    </linearGradient>
+    <!-- Active exposed coral frame gradient -->
+    <radialGradient id="coral" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#ff8362"/>
+      <stop offset="68%" stop-color="#f66744"/>
+      <stop offset="100%" stop-color="#dc5130"/>
+    </radialGradient>
+    <!-- Soft darkroom glow around active frame -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4.5" flood-color="#f66744" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle container -->
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="url(#bg)" stroke="url(#rim)" stroke-width="2"/>
+
+  <!-- Asymmetric 4-frame contact sheet -->
+  <g transform="translate(22 22)">
+    <!-- Unexposed frames (vertical 2:3, horizontal 3:2, small square) -->
+    <g fill="#17191d" stroke="#8a8f98" stroke-width="2.6" stroke-linejoin="round">
+      <rect x="0"  y="0"  width="32" height="44" rx="4.5"/>
+      <rect x="0"  y="52" width="44" height="32" rx="4.5"/>
+      <rect x="52" y="52" width="32" height="32" rx="4.5"/>
+    </g>
+
+    <!-- Subtle inner viewfinder corner ticks on unexposed frames -->
+    <g fill="none" stroke="#8a8f98" stroke-width="1.2" stroke-linecap="round" opacity="0.65">
+      <!-- Top-left frame -->
+      <path d="M5 10 V5 H10 M22 5 H27 V10 M5 34 V39 H10 M22 39 H27 V34"/>
+      <!-- Bottom-left frame -->
+      <path d="M5 62 V57 H10 M34 57 H39 V62 M5 74 V79 H10 M34 79 H39 V74"/>
+      <!-- Bottom-right frame -->
+      <path d="M57 62 V57 H62 M74 57 H79 V62 M57 74 V79 H62 M74 79 H79 V74"/>
+    </g>
+
+    <!-- Active exposed frame in coral #f66744 -->
+    <g filter="url(#glow)">
+      <rect x="40" y="0" width="44" height="44" rx="5" fill="url(#coral)"/>
+    </g>
+    <!-- Crisp inner viewfinder brackets on active frame -->
+    <path d="M45.5 11.5 V5.5 H51.5 M72.5 5.5 H78.5 V11.5 M45.5 32.5 V38.5 H51.5 M72.5 38.5 H78.5 V32.5"
+          fill="none" stroke="#1b1d21" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Refined editorial head-and-shoulders silhouette -->
+    <g fill="#1b1d21">
+      <!-- Head + neck -->
+      <path d="M62 9.5 c-4.2 0-7.2 3.1-7.2 7.5 c0 3.7 2.1 7 4.4 8.2 v2.3 h5.6 v-2.3 c2.3-1.2 4.4-4.5 4.4-8.2 c0-4.4-3-7.5-7.2-7.5 z"/>
+      <!-- Shoulders -->
+      <path d="M47.8 39 c0.6-6.2 6.3-10.2 14.2-10.2 s13.6 4 14.2 10.2 c0.1 1-0.6 1.5-1.5 1.5 H49.3 c-0.9 0-1.6-0.5-1.5-1.5 z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,117 @@
+{
+  "format": "photoshoot-presets/1",
+  "name": "Dark Gothic & Editorial",
+  "entries": [
+    {
+      "field": "top",
+      "label": "Samt-Korsett-Blazer",
+      "en": "Velvet corset blazer",
+      "group": "Dark Gothic",
+      "prompt": "tailored black velvet gothic tailored blazer with structured corset waist seaming and sharp lapels"
+    },
+    {
+      "field": "top",
+      "label": "Spitzen-Stehkragen-Bluse",
+      "en": "Lace high-collar blouse",
+      "group": "Dark Gothic",
+      "prompt": "romantic dark Victorian black lace high-collar blouse with ruffled cuffs and bishop sleeves"
+    },
+    {
+      "field": "top",
+      "label": "Langer Gothic-Wollmantel",
+      "en": "Long gothic wool overcoat",
+      "group": "Dark Gothic",
+      "prompt": "dramatic floor-sweeping black wool gothic tailored overcoat with wide lapels and fitted waist"
+    },
+    {
+      "field": "bottom",
+      "label": "Samt-Maxirock mit Schlitz",
+      "en": "Slit black velvet maxi skirt",
+      "group": "Dark Gothic",
+      "prompt": "flowing ankle-length black crushed velvet maxi skirt with a dramatic high side leg slit"
+    },
+    {
+      "field": "bottom",
+      "label": "Schnallen-Faltenmini",
+      "en": "Buckle pleated gothic mini",
+      "group": "Dark Gothic",
+      "prompt": "high-waisted black pleated gothic mini skirt accented with dual silver side buckle straps"
+    },
+    {
+      "field": "headwear",
+      "label": "Filz-Hexenhut Editorial",
+      "en": "Structured black felt witch hat",
+      "group": "Dark Gothic",
+      "prompt": "a structured wide-brimmed matte black wool felt editorial witch hat with sleek pointed crown"
+    },
+    {
+      "field": "jewellery",
+      "label": "Silber-Kreuz-Choker",
+      "en": "Silver cross velvet choker",
+      "group": "Dark Gothic",
+      "prompt": "a black velvet choker necklace with an ornate oxidized silver gothic cross pendant"
+    },
+    {
+      "field": "shoes",
+      "label": "Schnallen-Plateau-Boots",
+      "en": "Buckled gothic platform boots",
+      "group": "Dark Gothic",
+      "prompt": "chunky black leather gothic platform combat boots with multiple silver buckle straps and lug soles"
+    }
+  ],
+  "outfits": [
+    {
+      "name": "Dark Editorial Blazer",
+      "name_de": "Dark Editorial Blazer",
+      "fields": {
+        "top": "Velvet corset blazer",
+        "topColor": "Black",
+        "bottom": "Slit black velvet maxi skirt",
+        "shoes": "Pointed stiletto booties",
+        "shoesColor": "Black",
+        "jewellery": "Silver cross velvet choker"
+      },
+      "details": "high-fashion dark gothic editorial look pairing sculpted velvet blazer with flowing slit maxi skirt"
+    },
+    {
+      "name": "Romantic Velvet Goth",
+      "name_de": "Romantic Velvet Goth",
+      "fields": {
+        "top": "Lace high-collar blouse",
+        "topColor": "Black",
+        "bottom": "Slit black velvet maxi skirt",
+        "shoes": "Lace-up ankle boots",
+        "shoesColor": "Black",
+        "jewellery": "Silver cross velvet choker"
+      },
+      "details": "romantic Victorian-inspired dark gothic ensemble with delicate black lace collar and velvet drape"
+    },
+    {
+      "name": "Modern Witch Editorial",
+      "name_de": "Modern Witch Editorial",
+      "fields": {
+        "top": "Long gothic wool overcoat",
+        "topColor": "Black",
+        "bottom": "Buckle pleated gothic mini",
+        "hosiery": "Opaque tights",
+        "hosieryColor": "Black",
+        "shoes": "Buckled gothic platform boots",
+        "headwear": "Structured black felt witch hat"
+      },
+      "details": "architectural modern witch editorial with structured wool coat and wide-brimmed felt hat"
+    },
+    {
+      "name": "Noir Buckle Street",
+      "name_de": "Noir Buckle Street",
+      "fields": {
+        "top": "Lace high-collar blouse",
+        "topColor": "Black",
+        "bottom": "Buckle pleated gothic mini",
+        "hosiery": "Fishnet tights",
+        "shoes": "Buckled gothic platform boots",
+        "jewellery": "Silver cross velvet choker"
+      },
+      "details": "edgy dark street-goth silhouette with silver buckle pleats and chunky platform boots"
+    }
+  ]
+}

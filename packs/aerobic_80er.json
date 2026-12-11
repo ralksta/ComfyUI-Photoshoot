@@ -1,0 +1,100 @@
+{
+  "format": "photoshoot-presets/1",
+  "name": "80s Gym Aerobics",
+  "entries": [
+    {
+      "field": "headwear",
+      "label": "Frottee-Stirnband (80er)",
+      "en": "80s terrycloth headband",
+      "group": "80s Gym Aerobics",
+      "prompt": "a retro 1980s neon pink terrycloth athletic headband"
+    },
+    {
+      "field": "jewellery",
+      "label": "Aerobic-Schweißbänder",
+      "en": "Retro wrist sweatbands",
+      "group": "80s Gym Aerobics",
+      "prompt": "a pair of retro 1980s striped terrycloth wrist sweatbands"
+    },
+    {
+      "field": "hosiery",
+      "label": "Aerobic-Stulpen weiß",
+      "en": "White knit leg warmers",
+      "group": "80s Gym Aerobics",
+      "prompt": "chunky knit white 1980s scrunch leg warmers"
+    },
+    {
+      "field": "hosiery",
+      "label": "Glanz-Strumpfhose Neonpink",
+      "en": "Neon pink shiny tights",
+      "group": "80s Gym Aerobics",
+      "prompt": "shiny high-gloss neon pink 80s spandex tights"
+    },
+    {
+      "field": "top",
+      "label": "Aerobic-Sweatshirt (80er)",
+      "en": "80s off-shoulder sweatshirt",
+      "group": "80s Gym Aerobics",
+      "prompt": "cropped off-shoulder 1980s fleece sweatshirt with raw cut neckline and loose sleeves"
+    },
+    {
+      "field": "shoes",
+      "label": "Aerobic-Sneaker hoch (80er)",
+      "en": "80s high-top aerobics sneakers",
+      "group": "80s Gym Aerobics",
+      "prompt": "retro 1980s leather high-top aerobics sneakers with dual velcro ankle straps"
+    },
+    {
+      "builder": "location",
+      "field": "ort",
+      "label": "Aerobic-Studio (80er)",
+      "en": "1980s aerobics studio",
+      "group": "interior",
+      "prompt": "a bright 1980s aerobics gym studio with wall-to-wall mirrors, wooden dance floor, pastel wall stripes and potted palms"
+    }
+  ],
+  "outfits": [
+    {
+      "name": "80s Aerobics Classic",
+      "name_de": "80er Aerobic Klassik",
+      "fields": {
+        "bodysuit": "80s aerobics leotard",
+        "bodysuitColor": "Hot pink",
+        "hosiery": "White knit leg warmers",
+        "shoes": "80s high-top aerobics sneakers",
+        "shoesColor": "White",
+        "headwear": "80s terrycloth headband",
+        "jewellery": "Retro wrist sweatbands"
+      },
+      "details": "high-cut 1980s gym aerobics styling, glossy spandex sheen, upbeat retro fitness look"
+    },
+    {
+      "name": "80s Neon Spandex",
+      "name_de": "80er Neon-Spandex",
+      "fields": {
+        "bodysuit": "80s aerobics leotard",
+        "bodysuitColor": "Turquoise",
+        "hosiery": "Neon pink shiny tights",
+        "shoes": "80s high-top aerobics sneakers",
+        "shoesColor": "White",
+        "headwear": "80s terrycloth headband"
+      },
+      "details": "vibrant 1980s neon colorblock aerobics outfit, shiny layered spandex over tights"
+    },
+    {
+      "name": "80s Gym Warm-up",
+      "name_de": "80er Gym Warm-up",
+      "fields": {
+        "top": "80s off-shoulder sweatshirt",
+        "topColor": "Pastel pink",
+        "bottom": "Bike shorts",
+        "bottomColor": "Black",
+        "hosiery": "White knit leg warmers",
+        "shoes": "80s high-top aerobics sneakers",
+        "shoesColor": "White",
+        "jewellery": "Retro wrist sweatbands"
+      },
+      "details": "relaxed 1980s dance-studio warm-up look with slouched off-shoulder neckline"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "format": "photoshoot-presets/1",
+  "name": "Menswear Essentials",
+  "entries": [
+    {
+      "field": "shoes",
+      "label": "Oxford-Schuhe",
+      "en": "Leather oxford shoes",
+      "group": "Menswear",
+      "prompt": "polished leather oxford lace-up dress shoes"
+    },
+    {
+      "field": "shoes",
+      "label": "Derby-Schuhe",
+      "en": "Leather derby shoes",
+      "group": "Menswear",
+      "prompt": "leather derby lace-up shoes"
+    },
+    {
+      "field": "shoes",
+      "label": "Brogues",
+      "en": "Wingtip brogues",
+      "group": "Menswear",
+      "prompt": "wingtip leather brogue shoes"
+    },
+    {
+      "field": "shoes",
+      "label": "Derby-Stiefel schwer",
+      "en": "Heavy leather boots",
+      "group": "Menswear",
+      "prompt": "heavy black leather lace-up boots with thick soles"
+    },
+    {
+      "field": "shoes",
+      "label": "Bootsschuhe",
+      "en": "Leather boat shoes",
+      "group": "Menswear",
+      "prompt": "brown leather boat shoes"
+    },
+    {
+      "field": "shoes",
+      "label": "Lederstiefel kniehoch (Herren)",
+      "en": "Tall riding boots",
+      "group": "Menswear",
+      "prompt": "tall black leather riding boots"
+    },
+    {
+      "field": "hosiery",
+      "label": "Anzugsocken",
+      "en": "Fine dress socks",
+      "group": "Menswear",
+      "prompt": "fine dark dress socks"
+    },
+    {
+      "field": "hosiery",
+      "label": "Sportsocken hoch",
+      "en": "Crew sports socks",
+      "group": "Menswear",
+      "prompt": "white crew sports socks"
+    },
+    {
+      "field": "hosiery",
+      "label": "Kompressionsstrümpfe (Herren)",
+      "en": "Knee-high compression socks",
+      "group": "Menswear",
+      "prompt": "black knee-high compression socks"
+    },
+    {
+      "field": "jewellery",
+      "label": "Armbanduhr",
+      "en": "Steel wristwatch",
+      "group": "Menswear",
+      "prompt": "a classic steel wristwatch"
+    },
+    {
+      "field": "jewellery",
+      "label": "Siegelring",
+      "en": "Silver signet ring",
+      "group": "Menswear",
+      "prompt": "a heavy silver signet ring"
+    },
+    {
+      "field": "jewellery",
+      "label": "Manschettenknöpfe",
+      "en": "Silver cufflinks",
+      "group": "Menswear",
+      "prompt": "silver cufflinks"
+    },
+    {
+      "field": "jewellery",
+      "label": "Silberkette (Herren)",
+      "en": "Thick silver chain",
+      "group": "Menswear",
+      "prompt": "a thick silver chain necklace"
+    },
+    {
+      "field": "jewellery",
+      "label": "Krawatte lose",
+      "en": "Loosened silk tie",
+      "group": "Menswear",
+      "prompt": "a loosened silk necktie"
+    },
+    {
+      "field": "jewellery",
+      "label": "Fliege",
+      "en": "Black silk bow tie",
+      "group": "Menswear",
+      "prompt": "a black silk bow tie"
+    },
+    {
+      "field": "jewellery",
+      "label": "Hosenträger",
+      "en": "Leather suspenders",
+      "group": "Menswear",
+      "prompt": "dark leather suspenders"
+    },
+    {
+      "field": "headwear",
+      "label": "Trilby",
+      "en": "Felt trilby hat",
+      "group": "Menswear",
+      "prompt": "a narrow-brimmed felt trilby"
+    },
+    {
+      "field": "eyewear",
+      "label": "Wayfarer-Brille",
+      "en": "Wayfarer sunglasses",
+      "group": "Menswear",
+      "prompt": "black wayfarer sunglasses"
+    },
+    {
+      "field": "bodysuit",
+      "label": "Ringer-Singlet",
+      "en": "Wrestling singlet",
+      "group": "Menswear",
+      "prompt": "men's lycra wrestling singlet with a low scoop back"
+    },
+    {
+      "field": "bodysuit",
+      "label": "Herren-Tank-Body",
+      "en": "Men's tank bodysuit",
+      "group": "Menswear",
+      "prompt": "men's stretch cotton tank bodysuit with a snap crotch"
+    },
+    {
+      "field": "bodysuit",
+      "label": "Neopren-Shorty",
+      "en": "Neoprene shorty wetsuit",
+      "group": "Menswear",
+      "prompt": "men's neoprene short-sleeved short-leg shorty wetsuit"
+    },
+    {
+      "field": "bodysuit",
+      "label": "Herren-Badeanzug Retro",
+      "en": "Retro striped swimsuit",
+      "group": "Menswear",
+      "prompt": "men's vintage one-piece striped tank swimsuit with short legs"
+    },
+    {
+      "field": "top",
+      "label": "Herren-Oberhemd gekrempelt",
+      "en": "Tailored Oxford dress shirt",
+      "group": "Menswear",
+      "prompt": "tailored men's button-down Oxford dress shirt with neatly rolled sleeves and crisp collar"
+    },
+    {
+      "field": "top",
+      "label": "Herren-Blazer (Tweed)",
+      "en": "Structured tweed blazer",
+      "group": "Menswear",
+      "prompt": "tailored men's structured wool tweed jacket over a crisp collared shirt"
+    },
+    {
+      "field": "bottom",
+      "label": "Anzughose (Herren)",
+      "en": "Tailored dress trousers",
+      "group": "Menswear",
+      "prompt": "tailored men's flat-front wool dress trousers with a sharp crease"
+    },
+    {
+      "field": "bottom",
+      "label": "Chino-Hose (Herren)",
+      "en": "Slim cotton chinos",
+      "group": "Menswear",
+      "prompt": "slim tailored men's cotton chino trousers with neat hem"
+    }
+  ],
+  "outfits": [
+    {
+      "name": "Classic Gentleman",
+      "name_de": "Klassischer Gentleman",
+      "fields": {
+        "top": "Structured tweed blazer",
+        "topColor": "Grey",
+        "bottom": "Tailored dress trousers",
+        "bottomColor": "Grey",
+        "hosiery": "Fine dress socks",
+        "shoes": "Leather oxford shoes",
+        "shoesColor": "Black",
+        "headwear": "Felt trilby hat",
+        "jewellery": "Steel wristwatch"
+      },
+      "details": "timeless tailored menswear editorial look with structured wool blazer"
+    },
+    {
+      "name": "Smart Casual",
+      "name_de": "Smart Casual",
+      "fields": {
+        "top": "Tailored Oxford dress shirt",
+        "topColor": "White",
+        "bottom": "Slim cotton chinos",
+        "bottomColor": "Beige",
+        "shoes": "Wingtip brogues",
+        "shoesColor": "Beige",
+        "eyewear": "Wayfarer sunglasses",
+        "jewellery": "Leather suspenders"
+      },
+      "details": "relaxed tailored menswear styling with neatly rolled cuffs"
+    },
+    {
+      "name": "Retro Athletic",
+      "name_de": "Retro-Sport",
+      "fields": {
+        "bodysuit": "Retro striped swimsuit",
+        "bodysuitColor": "Navy",
+        "hosiery": "Crew sports socks",
+        "shoes": "Sneakers",
+        "shoesColor": "White"
+      },
+      "details": "vintage athletic menswear styling with clean retro contrast trim"
+    }
+  ]
+}

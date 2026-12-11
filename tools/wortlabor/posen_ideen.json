@@ -1,0 +1,114 @@
+{
+  "_comment": [
+    "Wording lab: 12 pose candidates from /Users/ralfo/Desktop/Images/posen",
+    "rendered in tight athletic wear so joints, legs and back stay clearly readable."
+  ],
+  "format": "photoshoot-wortlabor/1",
+  "name": "Posen-Ideen",
+  "seeds": [776610, 1401181143, 42],
+  "bildformat": "2:3",
+  "basis": {
+    "von": "beispiel-workflow",
+    "bildausschnitt": "Ganzkörper",
+    "kamera_mit_ausschnitt": true,
+    "zustaende": {
+      "wardrobe": {
+        "outfits": [
+          {
+            "id": "pose",
+            "name": "Pose",
+            "felder": {
+              "top": "Basic Crop Top",
+              "topColor": "Blau",
+              "bottom": "Radlerhose",
+              "bottomColor": "Schwarz",
+              "hosiery": "Nackte Beine",
+              "shoes": "Sneaker",
+              "shoesColor": "Weiß"
+            },
+            "texte": {"details": ""}
+          }
+        ],
+        "aktiv": 0
+      }
+    }
+  },
+  "gruppen": [
+    {
+      "id": "A",
+      "titel": "Boden & Akrobatik",
+      "slot": "pose",
+      "bildausschnitt": "Ganzkörper",
+      "kandidaten": [
+        {
+          "id": "prone-side-stretch",
+          "label": "Prone Side Stretch",
+          "wortlaut": "lying face down on the floor propped up on straight arms with her hips twisted to one side and legs stretched back, seen from behind at a three-quarter side angle"
+        },
+        {
+          "id": "reclining-foot-grab",
+          "label": "Reclining Foot Grab",
+          "wortlaut": "lying on her back on the floor with both legs raised high in the air in a wide V shape, holding both calves with her hands, seen from the front"
+        },
+        {
+          "id": "kneeling-back-view",
+          "label": "Kneeling Back View",
+          "wortlaut": "kneeling on the floor sitting back between her heels in a W-sit, seen straight from behind, arms relaxed at her sides"
+        },
+        {
+          "id": "prone-bridge",
+          "label": "Prone Bridge",
+          "wortlaut": "in a prone arch bridge on the floor, chest and forearms flat on the ground, hips raised high in the air, straight legs spread wide apart behind her, seen from the front"
+        },
+        {
+          "id": "floor-back-arm-up",
+          "label": "Rückenlage, ein Arm hoch",
+          "wortlaut": "lying flat on her back on the floor in side profile, both knees bent upright with feet flat on the floor, one arm stretched straight back along the floor above her head, the other hand resting on her stomach"
+        },
+        {
+          "id": "floor-back-sit",
+          "label": "Bodensitz von hinten",
+          "wortlaut": "sitting on the floor seen from behind with both legs folded to one side, leaning on one straight arm planted behind her, turning her head to look back over her shoulder"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "titel": "Sitz & Stand",
+      "slot": "pose",
+      "bildausschnitt": "Ganzkörper",
+      "kandidaten": [
+        {
+          "id": "seated-turn",
+          "label": "Seated Turn",
+          "wortlaut": "sitting sideways on the floor with one knee raised upright and the other leg folded flat beneath her, torso turned toward the camera, one hand raised gently near her ear"
+        },
+        {
+          "id": "supported-sit",
+          "label": "Supported Sit",
+          "wortlaut": "sitting on the floor facing forward with one knee raised upright and the other leg bent flat out to the side, leaning back on one straight arm planted behind her"
+        },
+        {
+          "id": "casual-flamingo",
+          "label": "Casual Flamingo",
+          "wortlaut": "standing on one straight leg with the other leg bent at the knee and foot tucked behind her calf in a playful flamingo stance, one hand on her hip, the other arm extended gracefully to the side"
+        },
+        {
+          "id": "crossover-stand",
+          "label": "Crossover Stand",
+          "wortlaut": "standing upright facing the camera with one leg crossed tightly in front of the other at the shins, arms hanging relaxed at her sides"
+        },
+        {
+          "id": "side-lean",
+          "label": "Side Lean",
+          "wortlaut": "standing with her legs crossed at the ankles, tilting her torso sideways to one side with one arm extended straight out to balance"
+        },
+        {
+          "id": "blocked-pose",
+          "label": "Blocked / Stop-Geste",
+          "wortlaut": "standing facing the camera with weight shifted to one hip, one arm raised and bent at the elbow with palm open facing outward in a playful stop gesture, the other arm relaxed"
+        }
+      ]
+    }
+  ]
+}

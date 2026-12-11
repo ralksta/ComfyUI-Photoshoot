@@ -1,0 +1,123 @@
+{
+  "format": "photoshoot-presets/1",
+  "name": "Uniforms & Aviation",
+  "entries": [
+    {
+      "field": "headwear",
+      "label": "Polizeimütze",
+      "en": "Police peaked cap",
+      "group": "Uniforms",
+      "prompt": "a dark navy peaked police officer cap with a silver badge"
+    },
+    {
+      "field": "headwear",
+      "label": "Offiziersmütze (Schirmmütze)",
+      "en": "Officer visor cap",
+      "group": "Uniforms",
+      "prompt": "an olive green peaked military officer visor cap with gold braid"
+    },
+    {
+      "field": "headwear",
+      "label": "Stewardess-Schiffchen",
+      "en": "Flight attendant cap",
+      "group": "Uniforms",
+      "prompt": "a navy blue flight attendant pillbox side cap with gold trim"
+    },
+    {
+      "field": "jewellery",
+      "label": "Piloten-Abzeichen (Brust)",
+      "en": "Aviator wings badge",
+      "group": "Uniforms",
+      "prompt": "a gold metal aviator wings chest badge"
+    },
+    {
+      "field": "jewellery",
+      "label": "Polizeikelle / Handfunkgerät",
+      "en": "Police radio",
+      "group": "Uniforms",
+      "prompt": "a black police handheld walkie-talkie radio"
+    },
+    {
+      "field": "top",
+      "label": "Polizei-Uniformhemd",
+      "en": "Police uniform shirt",
+      "group": "Uniforms",
+      "prompt": "tailored short-sleeve button-down police uniform shirt with chest pockets, shoulder epaulets and silver badge"
+    },
+    {
+      "field": "top",
+      "label": "Pilotenhemd mit Schulterklappen",
+      "en": "Pilot shirt with epaulets",
+      "group": "Uniforms",
+      "prompt": "crisp tailored button-down airline pilot shirt with dark gold-striped shoulder epaulets and chest pockets"
+    },
+    {
+      "field": "top",
+      "label": "Stewardess-Blazer",
+      "en": "Flight attendant blazer",
+      "group": "Uniforms",
+      "prompt": "tailored fitted flight attendant uniform blazer with gold buttons and crisp silk neck scarf"
+    },
+    {
+      "field": "bottom",
+      "label": "Uniformhose klassisch",
+      "en": "Tailored uniform trousers",
+      "group": "Uniforms",
+      "prompt": "straight-leg tailored dress uniform trousers with a sharp front crease and black leather belt"
+    },
+    {
+      "field": "shoes",
+      "label": "Uniform-Schnürschuhe",
+      "en": "Polished uniform dress shoes",
+      "group": "Uniforms",
+      "prompt": "polished glossy leather uniform lace-up dress shoes"
+    }
+  ],
+  "outfits": [
+    {
+      "name": "Police Officer",
+      "name_de": "Polizei-Uniform",
+      "fields": {
+        "top": "Police uniform shirt",
+        "topColor": "Navy",
+        "bottom": "Tailored uniform trousers",
+        "bottomColor": "Navy",
+        "shoes": "Polished uniform dress shoes",
+        "shoesColor": "Black",
+        "headwear": "Police peaked cap",
+        "jewellery": "Police radio"
+      },
+      "details": "crisp authentic dark navy police duty uniform with neat tailored fit"
+    },
+    {
+      "name": "Airline Pilot",
+      "name_de": "Airline-Pilot",
+      "fields": {
+        "top": "Pilot shirt with epaulets",
+        "topColor": "White",
+        "bottom": "Tailored uniform trousers",
+        "bottomColor": "Navy",
+        "shoes": "Polished uniform dress shoes",
+        "shoesColor": "Black",
+        "eyewear": "Aviators",
+        "jewellery": "Aviator wings badge"
+      },
+      "details": "commercial airline captain uniform with dark tie and gold-striped epaulets"
+    },
+    {
+      "name": "Flight Attendant",
+      "name_de": "Stewardess",
+      "fields": {
+        "top": "Flight attendant blazer",
+        "topColor": "Navy",
+        "bottom": "Pencil skirt",
+        "bottomColor": "Navy",
+        "hosiery": "Sheer tights (15 den)",
+        "shoes": "Ankle-strap pumps",
+        "shoesColor": "Black",
+        "headwear": "Flight attendant cap"
+      },
+      "details": "classic retro airline cabin crew uniform with crisp tailored silhouette"
+    }
+  ]
+}
